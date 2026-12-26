@@ -1,0 +1,57 @@
+body {
+  font-size: 16px;
+}
+
+.navbar-default {
+  background-color: #7a1f1f;
+  border-color: #5c1616;
+  border-radius: 0;
+}
+
+.navbar-default .navbar-brand,
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-brand:focus {
+  color: #fff;
+  font-weight: bold;
+}
+
+.navbar-default .navbar-toggle {
+  border-color: #fff;
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: #fff;
+}
+
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+  background-color: #9b2c2c;
+}
+
+/* Mobile dropdown menu */
+.navbar-default .navbar-collapse {
+  background-color: #f6e3c5;
+}
+
+.navbar-default .navbar-nav > li > a {
+  color: #3d1010;
+  border-bottom: 1px solid #d9bd8f;
+}
+
+#page-title {
+  margin-bottom: 30px;
+}
+
+.menu-section {
+  height: 700px;
+  margin-bottom: 30px;
+  padding: 15px;
+  background-color: #f6e3c5;
+  border: 1px solid #7a1f1f;
+}
+
+.menu-section h3 {
+  margin-top: 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #7a1f1f;
+}
